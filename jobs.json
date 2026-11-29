@@ -67,7 +67,7 @@
   },
   {
     "id": "rek_2",
-    "title": "Pharmacien(ne) responsable | Al Hoceima (Maroc)",
+    "title": "Pharmacien(ne)  | Al Hoceima (Maroc)",
     "company": "AKDITAL",
     "location": "Maroc",
     "salary": "N/A",
@@ -76,7 +76,7 @@
     "isReal": true,
     "isDirect": false,
     "sourceName": "Rekrute",
-    "link": "https://www.rekrute.com/offre-emploi-pharmacienne-responsable-recrutement-akdital-al-hoceima-189063.html",
+    "link": "https://www.rekrute.com/offre-emploi-pharmacienne-recrutement-akdital-al-hoceima-189063.html",
     "catId": "cat_health"
   },
   {
@@ -123,20 +123,6 @@
   },
   {
     "id": "rek_6",
-    "title": "Pilote PEPP / Secteur Automobile | Tetouan (Maroc)",
-    "company": "ALTEN Maroc",
-    "location": "Tetouan",
-    "salary": "N/A",
-    "posted": "Active",
-    "urgent": false,
-    "isReal": true,
-    "isDirect": false,
-    "sourceName": "Rekrute",
-    "link": "https://www.rekrute.com/offre-emploi-pilote-pepp-secteur-automobile-recrutement-alten-maroc-tetouan-189060.html",
-    "catId": "cat_admin"
-  },
-  {
-    "id": "rek_7",
     "title": "Software Engineer – Automotive Telematics & Test Automation | Fes (Maroc)",
     "company": "ALTEN Maroc",
     "location": "Fes",
@@ -150,21 +136,21 @@
     "catId": "cat_admin"
   },
   {
-    "id": "rek_8",
-    "title": "Agentic AI - Forward Deployed Engineer  | Fes (Maroc)",
+    "id": "rek_7",
+    "title": "Pilote PEPP / Secteur Automobile | Tetouan (Maroc)",
     "company": "ALTEN Maroc",
-    "location": "Fes",
+    "location": "Tetouan",
     "salary": "N/A",
     "posted": "Active",
     "urgent": false,
     "isReal": true,
     "isDirect": false,
     "sourceName": "Rekrute",
-    "link": "https://www.rekrute.com/offre-emploi-agentic-ai---forward-deployed-engineer-recrutement-alten-maroc-fes-189057.html",
+    "link": "https://www.rekrute.com/offre-emploi-pilote-pepp-secteur-automobile-recrutement-alten-maroc-tetouan-189060.html",
     "catId": "cat_admin"
   },
   {
-    "id": "rek_9",
+    "id": "rek_8",
     "title": "Approvisionneur | Tetouan (Maroc)",
     "company": "ALTEN Maroc",
     "location": "Tetouan",
@@ -175,6 +161,20 @@
     "isDirect": false,
     "sourceName": "Rekrute",
     "link": "https://www.rekrute.com/offre-emploi-approvisionneur-recrutement-alten-maroc-tetouan-189058.html",
+    "catId": "cat_admin"
+  },
+  {
+    "id": "rek_9",
+    "title": "Agentic AI - Forward Deployed Engineer  | Fes (Maroc)",
+    "company": "ALTEN Maroc",
+    "location": "Fes",
+    "salary": "N/A",
+    "posted": "Active",
+    "urgent": false,
+    "isReal": true,
+    "isDirect": false,
+    "sourceName": "Rekrute",
+    "link": "https://www.rekrute.com/offre-emploi-agentic-ai---forward-deployed-engineer-recrutement-alten-maroc-fes-189057.html",
     "catId": "cat_admin"
   }
 ]
