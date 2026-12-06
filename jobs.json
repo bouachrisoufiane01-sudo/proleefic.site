@@ -39,6 +39,20 @@
   },
   {
     "id": "rek_0",
+    "title": "Superviseur Réseau - Salé | Salé (Maroc)",
+    "company": "Groupe Label'Vie - Carrefour",
+    "location": "Salé",
+    "salary": "N/A",
+    "posted": "Active",
+    "urgent": false,
+    "isReal": true,
+    "isDirect": false,
+    "sourceName": "Rekrute",
+    "link": "https://www.rekrute.com/offre-emploi-superviseur-reseau---sale-recrutement-groupe-labelvie---carrefour-sale-189317.html",
+    "catId": "cat_it"
+  },
+  {
+    "id": "rek_1",
     "title": "Chargé(e) de Trésorerie | Casablanca (Maroc)",
     "company": "CAC (Centrale Automobile Chérifienne)",
     "location": "Casablanca",
@@ -52,7 +66,7 @@
     "catId": "cat_admin"
   },
   {
-    "id": "rek_1",
+    "id": "rek_2",
     "title": "Ingénieur Qualité Pharma | Casablanca (Maroc)",
     "company": "Capgemini Engineering",
     "location": "Casablanca",
@@ -66,7 +80,7 @@
     "catId": "cat_prod"
   },
   {
-    "id": "rek_2",
+    "id": "rek_3",
     "title": "vendeur | Casablanca (Maroc)",
     "company": "Ms Smart Electro",
     "location": "Casablanca",
@@ -80,7 +94,7 @@
     "catId": "cat_sales"
   },
   {
-    "id": "rek_3",
+    "id": "rek_4",
     "title": "vendeur | Rabat (Maroc)",
     "company": "Ms Smart Electro",
     "location": "Casablanca",
@@ -94,7 +108,7 @@
     "catId": "cat_sales"
   },
   {
-    "id": "rek_4",
+    "id": "rek_5",
     "title": "Conseiller Commercial DENZA | Rabat (Maroc)",
     "company": "Auto Nejma Maroc S.A.",
     "location": "Rabat",
@@ -108,7 +122,7 @@
     "catId": "cat_sales"
   },
   {
-    "id": "rek_5",
+    "id": "rek_6",
     "title": "Gestionnaire Sous-Traitance | Casablanca (Maroc)",
     "company": "Manpower Agences",
     "location": "Casablanca",
@@ -122,7 +136,7 @@
     "catId": "cat_admin"
   },
   {
-    "id": "rek_6",
+    "id": "rek_7",
     "title": "Administrateur Systèmes et Réseaux (H/F) | Mohammédia (Maroc)",
     "company": "",
     "location": "Mohammedia",
@@ -136,7 +150,7 @@
     "catId": "cat_it"
   },
   {
-    "id": "rek_7",
+    "id": "rek_8",
     "title": "Responsable Planification & Ordonnancement | Aïn Harrouda (Maroc)",
     "company": "ENI GROUP",
     "location": "Maroc",
@@ -150,7 +164,7 @@
     "catId": "cat_admin"
   },
   {
-    "id": "rek_8",
+    "id": "rek_9",
     "title": "Chef d'équipe d'injection Plastique | Aïn Harrouda (Maroc)",
     "company": "ENI GROUP",
     "location": "Maroc",
@@ -161,20 +175,6 @@
     "isDirect": false,
     "sourceName": "Rekrute",
     "link": "https://www.rekrute.com/offre-emploi-chef-dequipe-dinjection-plastique-recrutement-eni-group-ain-harrouda-189309.html",
-    "catId": "cat_prod"
-  },
-  {
-    "id": "rek_9",
-    "title": "Chef d'équipe d'injection Polystrène | Aïn Harrouda (Maroc)",
-    "company": "ENI GROUP",
-    "location": "Maroc",
-    "salary": "N/A",
-    "posted": "Active",
-    "urgent": false,
-    "isReal": true,
-    "isDirect": false,
-    "sourceName": "Rekrute",
-    "link": "https://www.rekrute.com/offre-emploi-chef-dequipe-dinjection-polystrene-recrutement-eni-group-ain-harrouda-189308.html",
     "catId": "cat_prod"
   }
 ]
