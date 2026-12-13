@@ -95,20 +95,6 @@
   },
   {
     "id": "rek_4",
-    "title": "Chargé Trade Marketing | Casablanca (Maroc)",
-    "company": "Groupe Label'Vie - Carrefour",
-    "location": "Casablanca",
-    "salary": "N/A",
-    "posted": "Active",
-    "urgent": false,
-    "isReal": true,
-    "isDirect": false,
-    "sourceName": "Rekrute",
-    "link": "https://www.rekrute.com/offre-emploi-charge-trade-marketing-recrutement-groupe-labelvie---carrefour-casablanca-189575.html",
-    "catId": "cat_admin"
-  },
-  {
-    "id": "rek_5",
     "title": "Acheteur Senior | Casablanca (Maroc)",
     "company": "Groupe Label'Vie - Carrefour",
     "location": "Casablanca",
@@ -119,6 +105,20 @@
     "isDirect": false,
     "sourceName": "Rekrute",
     "link": "https://www.rekrute.com/offre-emploi-acheteur-senior-recrutement-groupe-labelvie---carrefour-casablanca-189574.html",
+    "catId": "cat_admin"
+  },
+  {
+    "id": "rek_5",
+    "title": "Chargé Trade Marketing | Casablanca (Maroc)",
+    "company": "Groupe Label'Vie - Carrefour",
+    "location": "Casablanca",
+    "salary": "N/A",
+    "posted": "Active",
+    "urgent": false,
+    "isReal": true,
+    "isDirect": false,
+    "sourceName": "Rekrute",
+    "link": "https://www.rekrute.com/offre-emploi-charge-trade-marketing-recrutement-groupe-labelvie---carrefour-casablanca-189575.html",
     "catId": "cat_admin"
   },
   {
