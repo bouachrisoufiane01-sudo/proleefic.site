@@ -39,6 +39,48 @@
   },
   {
     "id": "rek_0",
+    "title": "Assistant(e) Administrative | Casablanca (Maroc)",
+    "company": "Manpower Agences",
+    "location": "Casablanca",
+    "salary": "N/A",
+    "posted": "Active",
+    "urgent": false,
+    "isReal": true,
+    "isDirect": false,
+    "sourceName": "Rekrute",
+    "link": "https://www.rekrute.com/offre-emploi-assistante-administrative-recrutement-manpower-agences-casablanca-190011.html",
+    "catId": "cat_admin"
+  },
+  {
+    "id": "rek_1",
+    "title": "Chargés de sourcing en recrutement (H/F) | Casablanca (Maroc)",
+    "company": "HP SEARCH",
+    "location": "Casablanca",
+    "salary": "N/A",
+    "posted": "Active",
+    "urgent": false,
+    "isReal": true,
+    "isDirect": false,
+    "sourceName": "Rekrute",
+    "link": "https://www.rekrute.com/offre-emploi-charges-de-sourcing-en-recrutement-hf-recrutement-hp-search-casablanca-189970.html",
+    "catId": "cat_admin"
+  },
+  {
+    "id": "rek_2",
+    "title": "Responsable prospection - Rabat | Rabat (Maroc)",
+    "company": "Groupe Label'Vie - Carrefour",
+    "location": "Rabat",
+    "salary": "N/A",
+    "posted": "Active",
+    "urgent": false,
+    "isReal": true,
+    "isDirect": false,
+    "sourceName": "Rekrute",
+    "link": "https://www.rekrute.com/offre-emploi-responsable-prospection---rabat-recrutement-groupe-labelvie---carrefour-rabat-190010.html",
+    "catId": "cat_admin"
+  },
+  {
+    "id": "rek_3",
     "title": "Chargée d’Administration du Personnel (H/F) | Casablanca (Maroc)",
     "company": "",
     "location": "Casablanca",
@@ -52,7 +94,7 @@
     "catId": "cat_admin"
   },
   {
-    "id": "rek_1",
+    "id": "rek_4",
     "title": "Gestionnaire de paie - H/F | Inchaden (Maroc)",
     "company": "AZURA GROUP",
     "location": "Maroc",
@@ -66,7 +108,7 @@
     "catId": "cat_admin"
   },
   {
-    "id": "rek_2",
+    "id": "rek_5",
     "title": "Chef(fe) de produit Solution Soprano (F/H) | Rabat (Maroc)",
     "company": "Sofrecom Maroc",
     "location": "Rabat",
@@ -80,7 +122,7 @@
     "catId": "cat_admin"
   },
   {
-    "id": "rek_3",
+    "id": "rek_6",
     "title": "Concepteur 3D – Agencement Commercial  | Casablanca (Maroc)",
     "company": "Bricoma",
     "location": "Casablanca",
@@ -94,7 +136,7 @@
     "catId": "cat_sales"
   },
   {
-    "id": "rek_4",
+    "id": "rek_7",
     "title": "Expert fonctionnel transverse (F/H) | Casablanca (Maroc)",
     "company": "Sofrecom Maroc",
     "location": "Casablanca",
@@ -108,7 +150,7 @@
     "catId": "cat_admin"
   },
   {
-    "id": "rek_5",
+    "id": "rek_8",
     "title": "Product Owner (F/H) | Rabat (Maroc)",
     "company": "Sofrecom Maroc",
     "location": "Rabat",
@@ -122,7 +164,7 @@
     "catId": "cat_admin"
   },
   {
-    "id": "rek_6",
+    "id": "rek_9",
     "title": "Electromécanicien  - H/F | Inchaden (Maroc)",
     "company": "AZURA GROUP",
     "location": "Maroc",
@@ -134,47 +176,5 @@
     "sourceName": "Rekrute",
     "link": "https://www.rekrute.com/offre-emploi-electromecanicien---hf-recrutement-azura-group-inchaden-190005.html",
     "catId": "cat_tech"
-  },
-  {
-    "id": "rek_7",
-    "title": "Scrum master (F/H) | Rabat (Maroc)",
-    "company": "Sofrecom Maroc",
-    "location": "Rabat",
-    "salary": "N/A",
-    "posted": "Active",
-    "urgent": false,
-    "isReal": true,
-    "isDirect": false,
-    "sourceName": "Rekrute",
-    "link": "https://www.rekrute.com/offre-emploi-scrum-master-fh-recrutement-sofrecom-maroc-rabat-189633.html",
-    "catId": "cat_admin"
-  },
-  {
-    "id": "rek_8",
-    "title": "Chef d'Agence | Laâyoune (Maroc)",
-    "company": "Fondation Arrawaj",
-    "location": "Maroc",
-    "salary": "N/A",
-    "posted": "Active",
-    "urgent": false,
-    "isReal": true,
-    "isDirect": false,
-    "sourceName": "Rekrute",
-    "link": "https://www.rekrute.com/offre-emploi-chef-dagence-recrutement-fondation-arrawaj-laayoune-190004.html",
-    "catId": "cat_admin"
-  },
-  {
-    "id": "rek_9",
-    "title": "Chef d'Agence | Fès (Maroc)",
-    "company": "Fondation Arrawaj",
-    "location": "Fès",
-    "salary": "N/A",
-    "posted": "Active",
-    "urgent": false,
-    "isReal": true,
-    "isDirect": false,
-    "sourceName": "Rekrute",
-    "link": "https://www.rekrute.com/offre-emploi-chef-dagence-recrutement-fondation-arrawaj-fes-190003.html",
-    "catId": "cat_admin"
   }
 ]
